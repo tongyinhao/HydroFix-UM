@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Module 3 调用 Gemini Vision API 必需的网络权限（普通权限，无需运行时弹窗） -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -21,6 +24,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- 仅用于 Module 3 独立测试；最终提交或合并正式版前改为 exported="false" 或移除 -->
+        <activity
+            android:name=".ai.AiTestActivity"
+            android:exported="true" />
     </application>
 
 </manifest>
