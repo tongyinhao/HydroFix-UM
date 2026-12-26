@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Module 3 调用 Gemini Vision API 必需的网络权限（普通权限，无需运行时弹窗） -->
+    <!-- Required for Module 3 to call the Gemini Vision API (normal permission, no runtime prompt) -->
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
@@ -25,7 +25,7 @@
             </intent-filter>
         </activity>
 
-        <!-- 仅用于 Module 3 独立测试；最终提交或合并正式版前改为 exported="false" 或移除 -->
+        <!-- Standalone test screen for Module 3 only; set exported="false" or remove before final submission -->
         <activity
             android:name=".ai.AiTestActivity"
             android:exported="true" />
